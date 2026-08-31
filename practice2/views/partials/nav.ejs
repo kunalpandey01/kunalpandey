@@ -1,0 +1,57 @@
+
+<section class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 px-4 py-12">
+
+    <div class="mx-auto max-w-3xl">
+
+        <!-- Heading -->
+        <div class="mb-8 text-center">
+            <h2 class="text-3xl font-extrabold text-indigo-700 sm:text-4xl">
+                Registered Homes
+            </h2>
+
+            <p class="mt-2 text-slate-600">
+                Here are all the homes registered on our platform.
+            </p>
+        </div>
+
+        <!-- Home List -->
+        <ul class="space-y-4">
+
+            <% homeAdded.forEach(function(home) { %>
+
+                <li class="group flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-md transition-all duration-300 hover:-translate-y-1 hover:border-indigo-300 hover:shadow-xl">
+
+                    <div class="flex items-center gap-4">
+
+                        <!-- Home Icon -->
+                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100 text-2xl transition duration-300 group-hover:bg-indigo-600">
+                            🏠
+                        </div>
+
+                        <!-- Home Name -->
+                        <div>
+                            <p class="text-sm font-medium text-slate-500">
+                                Home
+                            </p>
+
+                            <h3 class="text-lg font-bold text-slate-800 group-hover:text-indigo-700">
+                                <%= home.housename %>
+                            </h3>
+                        </div>
+
+                    </div>
+
+                    <!-- Arrow -->
+                    <span class="text-xl text-slate-400 transition duration-300 group-hover:translate-x-1 group-hover:text-indigo-600">
+                        →
+                    </span>
+
+                </li>
+
+            <% }); %>
+
+        </ul>
+
+    </div>
+
+</section>

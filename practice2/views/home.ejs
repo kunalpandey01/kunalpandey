@@ -1,0 +1,138 @@
+
+<%- include('partials/head') %>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-pink-50 to-indigo-100 text-slate-800">
+
+    <!-- Header / Hero Section -->
+    <header class="relative overflow-hidden">
+
+        <!-- Decorative background circles -->
+        <div class="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-pink-300/30 blur-3xl"></div>
+        <div class="absolute -right-20 top-10 h-80 w-80 rounded-full bg-indigo-300/30 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-8">
+
+            <!-- Navigation -->
+            <div class="mb-16">
+                <%- include('partials/nav') %>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="mx-auto max-w-4xl text-center">
+
+                <span class="mb-5 inline-block rounded-full border border-pink-200 bg-white/70 px-5 py-2 text-sm font-semibold text-pink-600 shadow-sm backdrop-blur">
+                    🏡 Find your perfect stay
+                </span>
+
+                <h1 class="text-5xl font-black tracking-tight text-slate-900 sm:text-6xl lg:text-7xl">
+                    Welcome to
+                    <span class="bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 bg-clip-text text-transparent">
+                        Airbnb
+                    </span>
+                </h1>
+
+                <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600 sm:text-xl">
+                    Discover beautiful homes, unforgettable stays, and amazing
+                    places to make your next journey special.
+                </p>
+
+                <!-- Buttons -->
+                <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+
+                    <a href="/host/add-home"
+                       class="group inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-8 py-4 text-lg font-bold text-white shadow-xl shadow-pink-500/30 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-2xl hover:shadow-pink-500/40">
+
+                        <span class="text-2xl transition duration-300 group-hover:rotate-12">
+                            🏠
+                        </span>
+
+                        Add Your Home
+
+                        <span class="transition duration-300 group-hover:translate-x-1">
+                            →
+                        </span>
+
+                    </a>
+
+                    <a href="#explore"
+                       class="rounded-full border border-slate-300 bg-white/70 px-8 py-4 text-lg font-semibold text-slate-700 shadow-sm backdrop-blur transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg">
+                        Explore Homes
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Features Section -->
+    <main id="explore">
+
+        <section class="mx-auto max-w-7xl px-6 pb-20 lg:px-8">
+
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+                <!-- Card 1 -->
+                <div class="group rounded-3xl border border-white/60 bg-white/70 p-8 shadow-lg backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                    <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-pink-100 text-3xl transition duration-300 group-hover:scale-110">
+                        🏡
+                    </div>
+
+                    <h2 class="text-xl font-bold text-slate-900">
+                        Beautiful Homes
+                    </h2>
+
+                    <p class="mt-3 leading-7 text-slate-600">
+                        Discover comfortable and beautiful homes for your perfect stay.
+                    </p>
+
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="group rounded-3xl border border-white/60 bg-white/70 p-8 shadow-lg backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                    <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-100 text-3xl transition duration-300 group-hover:scale-110">
+                        ✨
+                    </div>
+
+                    <h2 class="text-xl font-bold text-slate-900">
+                        Amazing Experiences
+                    </h2>
+
+                    <p class="mt-3 leading-7 text-slate-600">
+                        Turn every trip into a memorable experience with unique stays.
+                    </p>
+
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="group rounded-3xl border border-white/60 bg-white/70 p-8 shadow-lg backdrop-blur transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+
+                    <div class="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-100 text-3xl transition duration-300 group-hover:scale-110">
+                        ❤️
+                    </div>
+
+                    <h2 class="text-xl font-bold text-slate-900">
+                        Made With Love
+                    </h2>
+
+                    <p class="mt-3 leading-7 text-slate-600">
+                        Find places that feel like home, wherever your journey takes you.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+
