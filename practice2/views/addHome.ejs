@@ -1,0 +1,106 @@
+
+<%- include('partials/head') %>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-pink-50 to-indigo-100 text-slate-800">
+
+    <!-- Header -->
+    <header class="px-6 pt-12 text-center">
+
+        <div class="mx-auto max-w-3xl">
+
+            <span class="inline-block rounded-full bg-pink-100 px-5 py-2 text-sm font-bold text-pink-600 shadow-sm">
+                🏡 Become a Host
+            </span>
+
+            <h1 class="mt-5 text-4xl font-black tracking-tight text-slate-900 sm:text-5xl">
+                Register Your
+                <span class="bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 bg-clip-text text-transparent">
+                    Home
+                </span>
+            </h1>
+
+            <p class="mx-auto mt-4 max-w-xl text-lg text-slate-600">
+                Share your beautiful home with guests and start creating
+                amazing experiences.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- Form Section -->
+    <main class="flex justify-center px-6 py-12">
+
+        <div class="w-full max-w-xl">
+
+            <form
+                action="/host/add-home"
+                method="POST"
+                class="rounded-3xl border border-white/70 bg-white/80 p-8 shadow-2xl backdrop-blur-xl sm:p-10"
+            >
+
+                <!-- House Icon -->
+                <div class="mb-8 flex justify-center">
+                    <div class="flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-pink-500 to-purple-600 text-4xl shadow-lg shadow-pink-500/30">
+                        🏠
+                    </div>
+                </div>
+
+
+                <!-- Input -->
+                <div>
+                    <label
+                        for="housename"
+                        class="mb-3 block text-sm font-bold text-slate-700"
+                    >
+                        House Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="housename"
+                        id="housename"
+                        placeholder="Enter the name of your house"
+                        required
+                        class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-lg text-slate-800 outline-none transition duration-300 placeholder:text-slate-400 focus:border-pink-500 focus:bg-white focus:ring-4 focus:ring-pink-500/20"
+                    >
+                </div>
+
+
+                <!-- Submit Button -->
+                <button
+                    type="submit"
+                    class="group mt-7 flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-pink-500 to-purple-600 px-6 py-4 text-lg font-bold text-white shadow-lg shadow-pink-500/30 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-pink-500/40"
+                >
+                    <span>✨</span>
+
+                    Add My Home
+
+                    <span class="transition duration-300 group-hover:translate-x-1">
+                        →
+                    </span>
+                </button>
+
+
+                <!-- Back Link -->
+                <div class="mt-6 text-center">
+
+                    <a
+                        href="/"
+                        class="font-semibold text-slate-500 transition hover:text-pink-600"
+                    >
+                        ← Back to Home
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
